@@ -1,0 +1,5 @@
+/* Tokens pilotés par le scroll : --t va de 0 (2006) à 1 (2046). */
+:root { --t: 0; }
+html, body { margin: 0; min-height: 100%; }
+body { font-family: Verdana, Tahoma, sans-serif; background: #0b1d3a; color: #fff; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
