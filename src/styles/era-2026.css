@@ -1,0 +1,12 @@
+/* ═════════ TRANSITION 2016 + ÈRE 2026 : l'âge de l'intelligence ═════════ */
+.era-2016, .era-2026 { font-family: var(--f2026); }
+.era-2016 h2, .era-2026 h2 { margin: 0 0 14px; font-weight: 700; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.08; letter-spacing: -.025em; }
+.era-2016 h3, .era-2016 h4, .era-2026 h3, .era-2026 h4 { font-family: var(--f2026); font-weight: 650; }
+.era-2016 { display: flex; align-items: center; }
+.era-2016 .wrap, .era-2026 .wrap { width: min(980px, 100% - 32px); }
+.era-2026 .intro, .era-2016 .intro { font-size: 1.12rem; }
+.era-2016 .art-icon, .era-2026 .art-icon { font-family: var(--f2026); border-radius: calc(var(--radius) * .7); }
+
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { padding: 8px 14px; color: var(--panel-fg); background: var(--panel); border: var(--bw) solid var(--border); border-radius: calc(var(--radius) * 3); -webkit-backdrop-filter: blur(var(--blur)); backdrop-filter: blur(var(--blur)); font-size: .92rem; }
+.era-2026 .curator-card { background-image: linear-gradient(135deg, rgba(139,92,246,.14), rgba(59,130,246,.1)); }

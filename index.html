@@ -3,13 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12326a">
   <title>Le Musée de l'Humanité — 2006 · 2046</title>
   <meta name="description" content="Quarante ans d'innovation. Un voyage dans le temps. Un avenir infini à construire.">
-  <link rel="stylesheet" href="/src/styles/base.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2312326a'/%3E%3Crect x='2' y='6' width='12' height='2' fill='%23fff'/%3E%3Crect x='3' y='8' width='2' height='5' fill='%23c0c0c0'/%3E%3Crect x='7' y='8' width='2' height='5' fill='%23c0c0c0'/%3E%3Crect x='11' y='8' width='2' height='5' fill='%23c0c0c0'/%3E%3Crect x='6' y='3' width='4' height='3' fill='%23fff'/%3E%3C/svg%3E">
 </head>
 <body>
-  <noscript>Ce musée a besoin de JavaScript pour voyager dans le temps.</noscript>
-  <main id="app"></main>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="layer layer-dots" aria-hidden="true"></div>
+  <div class="layer layer-grid" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#entree" aria-label="Le Musée de l'Humanité, retour à l'entrée">
+      <svg class="logo" viewBox="0 0 16 16" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true">
+        <rect x="6" y="1" width="4" height="1" fill="currentColor"/><rect x="4" y="2" width="8" height="1" fill="currentColor"/><rect x="2" y="3" width="12" height="2" fill="currentColor"/>
+        <rect x="3" y="6" width="2" height="6" fill="currentColor"/><rect x="7" y="6" width="2" height="6" fill="currentColor"/><rect x="11" y="6" width="2" height="6" fill="currentColor"/>
+        <rect x="1" y="13" width="14" height="2" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">Musée de l'Humanité</span>
+    </a>
+    <nav class="topnav" aria-label="Principal">
+      <a href="#origines">Origines</a>
+      <a href="#present">Aujourd'hui</a>
+      <a href="#futur">Futur</a>
+      <a href="#hall">Hall</a>
+    </nav>
+    <span class="tokens" title="Jetons Chrono : points de progression fictifs, sans valeur monétaire"><span class="coin" aria-hidden="true"></span><span id="token-count">0</span><span class="sr">jeton Chrono</span></span>
+  </header>
+
+  <nav id="timeline" class="rail"></nav>
+
+  <main id="contenu">
+
+    <!-- 1 · ENTRÉE (2006) -->
+    <section id="entree" class="sec hero era-2006" data-t="0" aria-labelledby="titre">
+      <div class="ticker" aria-hidden="true"><span>★ Bienvenue sur le site officiel du Musée de l'Humanité ★ Meilleure résolution : 1024×768 ★ Merci de ne pas oublier de signer le livre d'or ★</span></div>
+      <div class="win hero-win">
+        <div class="titlebar"><span class="tb-title">Le Musée de l'Humanité – Navigateur</span><span class="tb-btns" aria-hidden="true"><i>_</i><i>▢</i><i>✕</i></span></div>
+        <div class="addressbar" aria-hidden="true"><span>Adresse</span><code>http://www.musee-humanite.org/2006</code></div>
+        <div class="win-body">
+          <svg class="hero-logo" viewBox="0 0 16 16" width="96" height="96" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="6" y="1" width="4" height="1" fill="#0033cc"/><rect x="4" y="2" width="8" height="1" fill="#0033cc"/><rect x="2" y="3" width="12" height="2" fill="#003399"/>
+            <rect x="3" y="6" width="2" height="6" fill="#8a96ad"/><rect x="7" y="6" width="2" height="6" fill="#8a96ad"/><rect x="11" y="6" width="2" height="6" fill="#8a96ad"/>
+            <rect x="1" y="13" width="14" height="2" fill="#003399"/><rect x="7" y="3" width="2" height="1" fill="#ffd23f"/>
+          </svg>
+          <h1 id="titre">Le Musée de l'Humanité</h1>
+          <p class="years">2006 — 2046</p>
+          <p class="lead">Quarante ans d'inventions, de découvertes et de rêves. Poussez la porte d'un vieux site de 2006 : plus vous descendez, plus le temps avance.</p>
+          <a class="btn btn-big" href="#origines">Entrer dans le musée</a>
+          <p class="counter" aria-hidden="true">Vous êtes le visiteur n° <b>004 217</b></p>
+        </div>
+      </div>
+      <p class="scrollhint"><span aria-hidden="true">▼</span> Faites défiler pour voyager dans le temps</p>
+    </section>
+
+    <!-- 2 · ORIGINES (2006) -->
+    <section id="origines" class="sec era-2006" data-t="0" aria-labelledby="h-origines">
+      <div class="wrap">
+        <h2 id="h-origines">Les origines — 2006</h2>
+        <p class="intro">L'internet devient social, la vidéo en ligne explose, l'informatique passe dans les nuages. Voici ce qui se passait cette année-là.</p>
+
+        <div class="card">
+          <h3>Chronologie de l'année 2006</h3>
+          <div class="table-scroll">
+            <table class="chrono">
+              <thead><tr><th scope="col">Date</th><th scope="col">Événement</th><th scope="col">Pourquoi c'est important</th></tr></thead>
+              <tbody>
+                <tr><td>Mars</td><td>Amazon lance S3, premier service d'Amazon Web Services</td><td>Le stockage à la demande ouvre l'ère du cloud.</td></tr>
+                <tr><td>Juillet</td><td>Lancement public de Twitter</td><td>Le message court devient un média mondial.</td></tr>
+                <tr><td>Août</td><td>L'Union astronomique internationale reclasse Pluton en planète naine</td><td>Une définition scientifique change à cause de nouvelles découvertes.</td></tr>
+                <tr><td>Septembre</td><td>Facebook s'ouvre à toute personne de plus de 13 ans</td><td>Les réseaux sociaux quittent les campus.</td></tr>
+                <tr><td>Octobre</td><td>Google annonce le rachat de YouTube</td><td>La vidéo en ligne devient grand public.</td></tr>
+                <tr><td>Novembre</td><td>La Wii sort et fait jouer toute la famille</td><td>Le jeu vidéo se joue avec le corps.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="slot card" data-slot="fortune-machine">
+          <h3>La Machine à Fortune</h3>
+          <p>Une machine à sous pour piocher des artefacts du musée, avec des jetons Chrono (aucun argent réel).</p>
+          <p class="slot-note">En construction : phase 4.</p>
+        </div>
+
+        <h3 class="sub">Cartes d'artefacts</h3>
+        <ul class="cards cards-3">
+          <li class="card artifact"><span class="art-icon" aria-hidden="true">S3</span><h4>Stockage dans le cloud</h4><p class="meta">2006 · Informatique</p><p>Des serveurs loués à la minute plutôt qu'achetés.</p></li>
+          <li class="card artifact"><span class="art-icon" aria-hidden="true">Tw</span><h4>Le message de 140 caractères</h4><p class="meta">2006 · Communication</p><p>Une idée, une phrase, le monde entier.</p></li>
+          <li class="card artifact"><span class="art-icon" aria-hidden="true">Wii</span><h4>La manette qui bouge</h4><p class="meta">2006 · Jeu vidéo</p><p>Capteurs de mouvement dans le salon.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 · TRANSITION (2016) -->
+    <section id="transition-2016" class="sec era-2016" data-t="0.25" aria-labelledby="h-2016">
+      <div class="wrap">
+        <h2 id="h-2016">2016 — Tout s'accélère</h2>
+        <p class="intro">Dix ans plus tard, les bordures biseautées disparaissent. Les écrans tiennent dans la poche, les machines apprennent, et la science mesure l'invisible.</p>
+        <ul class="cards cards-3">
+          <li class="card"><h4>Les ondes gravitationnelles</h4><p class="meta">Février 2016 · Physique</p><p>La collaboration LIGO annonce la première détection directe, un siècle après la prédiction d'Einstein.</p></li>
+          <li class="card"><h4>AlphaGo bat Lee Sedol</h4><p class="meta">Mars 2016 · Intelligence artificielle</p><p>Un programme remporte 4 parties sur 5 au jeu de go, que l'on croyait hors de portée.</p></li>
+          <li class="card"><h4>Proxima b</h4><p class="meta">Août 2016 · Astronomie</p><p>Une planète potentiellement tempérée est découverte autour de l'étoile la plus proche du Soleil.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4 · PRÉSENT (2026) -->
+    <section id="present" class="sec era-2026" data-t="0.5" aria-labelledby="h-2026">
+      <div class="wrap">
+        <h2 id="h-2026">Aujourd'hui — 2026, l'âge de l'intelligence</h2>
+        <p class="intro">Les machines conversent, les laboratoires s'automatisent, les expositions deviennent interactives. Choisissez un domaine et laissez le musée vous guider.</p>
+
+        <ul class="chips" aria-label="Catégories d'innovation">
+          <li>Intelligence artificielle</li><li>Exploration spatiale</li><li>Médecine</li><li>Robotique</li>
+          <li>Énergies renouvelables</li><li>Communication</li><li>Découvertes scientifiques</li><li>Environnement</li>
+        </ul>
+
+        <div class="grid-2">
+          <div class="slot card" data-slot="innovation-roulette" data-tilt>
+            <h3>La Roulette de l'Innovation</h3>
+            <p>Faites tourner la roue : elle choisit une exposition, révèle une innovation et vous fait gagner des jetons Chrono en apprenant.</p>
+            <p class="slot-note">En construction : phase 4.</p>
+          </div>
+          <div class="slot card curator-card" data-slot="curator" data-tilt>
+            <h3>Le Conservateur</h3>
+            <p>Un guide venu de 2046. Il compose votre visite selon vos centres d'intérêt et reconstitue les souvenirs effacés.</p>
+            <p class="slot-note">En construction : phase 5.</p>
+          </div>
+        </div>
+
+        <h3 class="sub">Expositions interactives</h3>
+        <ul class="cards cards-3">
+          <li class="card artifact" data-tilt><span class="art-icon" aria-hidden="true">IA</span><h4>Les assistants conversationnels</h4><p class="meta">2026 · Intelligence artificielle</p><p>Écrire, chercher, apprendre : la conversation devient une interface.</p></li>
+          <li class="card artifact" data-tilt><span class="art-icon" aria-hidden="true">ADN</span><h4>La médecine sur mesure</h4><p class="meta">2026 · Médecine</p><p>Des soins adaptés au profil de chaque patient.</p></li>
+          <li class="card artifact" data-tilt><span class="art-icon" aria-hidden="true">Sol</span><h4>Le soleil en tête</h4><p class="meta">2026 · Énergie</p><p>Le renouvelable change la carte énergétique du monde.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5 · TRANSITION VERS LE FUTUR -->
+    <section id="transition-futur" class="sec era-2036" data-t="0.75" aria-labelledby="h-2036">
+      <div class="wrap narrow">
+        <h2 id="h-2036">Les souvenirs du futur s'effacent</h2>
+        <p class="memory">En 2046, quelqu'un a remarqué que <span class="lost">des inventions</span> manquaient aux archives. Pas détruites : <span class="lost">oubliées</span>, une à une, comme si personne n'avait su <span class="lost">comment elles étaient nées</span>.</p>
+        <p class="memory">Alors un conservateur est remonté le long de la frise. Il sait ce qui doit exister. Il lui manque <span class="lost">les détails</span>, <span class="lost">les dates</span>, <span class="lost">les raisons</span>.</p>
+        <p class="memory">Vous allez l'aider à s'en souvenir.</p>
+      </div>
+    </section>
+
+    <!-- 6 · FUTUR (2046) -->
+    <section id="futur" class="sec era-2046" data-t="1" aria-labelledby="h-2046">
+      <canvas class="particles" aria-hidden="true"></canvas>
+      <div class="wrap wide">
+        <h2 id="h-2046">2046 — L'avenir de l'humanité</h2>
+        <p class="notice" role="note"><strong>Contenu spéculatif.</strong> Les expositions ci-dessous sont des scénarios imaginés, pas des prévisions scientifiques.</p>
+
+        <div class="holo-row">
+          <div class="holo" aria-hidden="true"><span class="holo-ring r1"></span><span class="holo-ring r2"></span><span class="holo-core"></span></div>
+          <p class="holo-text">Le Conservateur prend forme : dernier état de l'interface, mémoire partielle, mission en cours.</p>
+        </div>
+
+        <ul class="cards cards-3 float">
+          <li class="card artifact" data-tilt><span class="badge">Spéculatif</span><h4>Un avant-poste hors de la Terre</h4><p class="meta">2046 · Espace</p><p>Une base habitée en permanence, ravitaillée par des cargos autonomes.</p></li>
+          <li class="card artifact" data-tilt><span class="badge">Spéculatif</span><h4>Le partenaire de recherche</h4><p class="meta">2046 · Intelligence artificielle</p><p>Des IA proposent des hypothèses, les chercheurs les mettent à l'épreuve.</p></li>
+          <li class="card artifact" data-tilt><span class="badge">Spéculatif</span><h4>Le réseau sans carbone</h4><p class="meta">2046 · Énergie</p><p>Un réseau électrique mondial alimenté surtout par le renouvelable.</p></li>
+        </ul>
+
+        <div class="slot card" data-slot="probability-lab" data-tilt>
+          <h3>Le Laboratoire des Probabilités</h3>
+          <p>Répartissez vos jetons Chrono entre des futurs possibles. Le Conservateur vous contredit, vous montre des faits, et parfois il bluffe.</p>
+          <p class="slot-note">En construction : phases 4 et 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · HALL -->
+    <section id="hall" class="sec era-2046 hall" data-t="1" aria-labelledby="h-hall">
+      <div class="wrap wide">
+        <h2 id="h-hall">Le Hall des réalisations humaines</h2>
+        <ul class="cards cards-4">
+          <li class="slot card" data-slot="collection"><h4>Ma collection</h4><p class="slot-note">Phase 3</p></li>
+          <li class="slot card" data-slot="tokens"><h4>Mes jetons Chrono</h4><p class="slot-note">Phase 4</p></li>
+          <li class="slot card" data-slot="achievements"><h4>Mes succès</h4><p class="slot-note">Phase 6</p></li>
+          <li class="slot card" data-slot="vision"><h4>Ma vision du futur</h4><p class="slot-note">Phase 6</p></li>
+        </ul>
+        <blockquote class="finale">
+          <p>Le futur n'est pas écrit. Il se construit, génération après génération, par ceux qui osent le chercher.</p>
+          <footer>Quarante ans d'innovation. Un voyage à travers le temps. Un avenir infini à construire.</footer>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
